@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 | プライバシーポリシー</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #ff8eb3;
+            --secondary-color: #ffb6d5;
+            --accent-color: #a5dee5;
+            --text-color: #5a5a5a;
+            --light-bg: #fff9fb;
+            --card-bg: #ffffff;
+            --shadow: 0 8px 20px rgba(255, 142, 179, 0.15);
+            --card-radius: 24px;
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Nunito', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background: linear-gradient(135deg, #ffeff7 0%, #e6f7ff 100%);
+            min-height: 100vh;
+            padding: 20px;
+            background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23ffb6d5' fill-opacity='0.2' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 40px 30px;
+            background: var(--card-bg);
+            border-radius: var(--card-radius);
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+            border: 3px solid var(--secondary-color);
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #ff8eb3, #ffb6d5, #a5dee5, #ffd1dc);
+        }
+        
+        .header-decoration {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0); }
+        }
+        
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 2.8rem;
+            font-weight: 700;
+            text-shadow: 2px 2px 0px rgba(255, 182, 213, 0.3);
+            position: relative;
+            display: inline-block;
+        }
+        
+        h1::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 10%;
+            width: 80%;
+            height: 8px;
+            background: var(--accent-color);
+            border-radius: 4px;
+            opacity: 0.6;
+        }
+        
+        .subtitle {
+            color: #888;
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .language-selector {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+        
+        .lang-btn {
+            padding: 14px 22px;
+            background: white;
+            border: 2px solid var(--secondary-color);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 8px rgba(255, 142, 179, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .lang-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: var(--transition);
+        }
+        
+        .lang-btn:hover::before {
+            left: 100%;
+        }
+        
+        .lang-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(255, 142, 179, 0.3);
+            border-color: var(--primary-color);
+        }
+        
+        .lang-btn.active {
+            background: var(--primary-color);
+            color: white;
+            border-color: var(--primary-color);
+            box-shadow: 0 8px 15px rgba(255, 142, 179, 0.4);
+        }
+        
+        .policy-content {
+            background: var(--card-bg);
+            border-radius: var(--card-radius);
+            padding: 40px;
+            box-shadow: var(--shadow);
+            display: none;
+            margin-bottom: 30px;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--secondary-color);
+        }
+        
+        .policy-content::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 10px;
+            height: 100%;
+            background: linear-gradient(to bottom, #ff8eb3, #ffb6d5, #a5dee5);
+            border-radius: 5px 0 0 5px;
+        }
+        
+        .policy-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            margin: 35px 0 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px dashed var(--secondary-color);
+            font-size: 1.9rem;
+            position: relative;
+            padding-left: 20px;
+        }
+        
+        h2::before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            margin: 25px 0 15px;
+            font-size: 1.5rem;
+            padding-left: 15px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+        
+        ul {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        
+        li {
+            margin-bottom: 12px;
+            position: relative;
+            padding-left: 10px;
+        }
+        
+        li::before {
+            content: '❤';
+            color: var(--primary-color);
+            position: absolute;
+            left: -20px;
+            font-size: 0.9rem;
+        }
+        
+        .contact-info {
+            background: var(--light-bg);
+            padding: 25px;
+            border-radius: 18px;
+            margin-top: 35px;
+            border: 2px dashed var(--secondary-color);
+            position: relative;
+        }
+        
+        .contact-info::before {
+            content: '✉';
+            position: absolute;
+            top: -15px;
+            left: 20px;
+            background: var(--card-bg);
+            padding: 0 10px;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        .email-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+            display: inline-block;
+            padding: 8px 15px;
+            border-radius: 10px;
+            background: rgba(255, 142, 179, 0.1);
+            border: 1px solid rgba(255, 142, 179, 0.3);
+        }
+        
+        .email-link:hover {
+            background-color: rgba(255, 142, 179, 0.2);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 10px rgba(255, 142, 179, 0.2);
+        }
+        
+        .last-updated {
+            color: #888;
+            font-style: italic;
+            margin-bottom: 35px;
+            padding: 18px;
+            background: var(--light-bg);
+            border-radius: 15px;
+            display: inline-block;
+            font-size: 1rem;
+            border: 2px dashed var(--accent-color);
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #888;
+            font-size: 0.95rem;
+            padding: 25px;
+            background: var(--card-bg);
+            border-radius: var(--card-radius);
+            box-shadow: var(--shadow);
+            border: 2px solid var(--secondary-color);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-color);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 142, 179, 0.4);
+            transition: var(--transition);
+            z-index: 100;
+            opacity: 0;
+            visibility: hidden;
+            font-size: 1.5rem;
+            border: 2px solid white;
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px) scale(1.1);
+            background: var(--secondary-color);
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+            
+            .policy-content {
+                padding: 25px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .lang-btn {
+                padding: 12px 18px;
+                font-size: 0.9rem;
+            }
+            
+            .language-selector {
+                gap: 8px;
+            }
+            
+            .back-to-top {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+            }
+        }
+        
+        .heart-animation {
+            position: absolute;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+            opacity: 0;
+            animation: heartFloat 5s linear infinite;
+        }
+        
+        @keyframes heartFloat {
+            0% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-decoration">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h1><i class="fas fa-shield-alt"></i> 隐私政策</h1>
+            <p class="subtitle">视频解析工具 - 保护您的隐私是我们的首要任务 ❤</p>
+            
+            <div class="language-selector">
+                <button class="lang-btn active" data-lang="zh"><i class="fas fa-language"></i> 中文</button>
+                <button class="lang-btn" data-lang="zh-TW"><i class="fas fa-language"></i> 繁體中文</button>
+                <button class="lang-btn" data-lang="en"><i class="fas fa-language"></i> English</button>
+                <button class="lang-btn" data-lang="ja"><i class="fas fa-language"></i> 日本語</button>
+                <button class="lang-btn" data-lang="ko"><i class="fas fa-language"></i> 한국어</button>
+                <button class="lang-btn" data-lang="ru"><i class="fas fa-language"></i> Русский</button>
+            </div>
+        </header>
+        
+        <!-- 中文隐私政策 -->
+        <div id="policy-zh" class="policy-content active">
+            <div class="last-updated">最后更新日期：<strong>2024年12月1日</strong></div>
+            
+            <h2>1. 简介</h2>
+            <p>欢迎使用"<strong>视频解析工具</strong>"（以下简称"本应用"）。我们高度重视您的隐私保护，并致力于透明地说明我们如何收集、使用和保护您的信息。</p>
+            <p>本隐私政策解释了当您使用我们的应用时，我们如何处理您的个人信息。</p>
+
+            <h2>2. 信息收集与使用</h2>
+            <h3>2.1 我们收集的信息</h3>
+            <p>为了提供更好的服务，我们可能会收集以下信息：</p>
+            <ul>
+                <li><strong>设备信息</strong>：设备型号、操作系统版本、唯一设备标识符</li>
+                <li><strong>使用数据</strong>：应用使用频率、功能使用情况、崩溃报告</li>
+                <li><strong>网络信息</strong>：IP地址、网络类型（WiFi/移动数据）</li>
+                <li><strong>解析记录</strong>：您解析的视频链接和结果（仅存储在本地设备）</li>
+            </ul>
+
+            <h3>2.2 信息使用目的</h3>
+            <ul>
+                <li>提供视频解析核心功能</li>
+                <li>改进应用性能和用户体验</li>
+                <li>分析和修复应用崩溃问题</li>
+                <li>个性化内容推荐</li>
+                <li>显示相关广告</li>
+            </ul>
+
+            <h2>3. 第三方服务</h2>
+            <p>我们集成了以下第三方服务：</p>
+            <ul>
+                <li><strong>Google AdMob</strong>：用于展示广告。AdMob可能会收集设备信息用于个性化广告推荐。</li>
+                <li><strong>Google Analytics</strong>：用于分析应用使用情况，帮助我们改进服务。</li>
+            </ul>
+            <p>我们建议您查看这些第三方的隐私政策，了解他们如何处理您的数据。</p>
+
+            <h2>4. 数据存储与保护</h2>
+            <h3>4.1 数据存储</h3>
+            <ul>
+                <li>您的解析记录和历史数据仅存储在设备本地</li>
+                <li>分析数据和崩溃报告会加密后存储在安全的服务器上</li>
+                <li>我们不会长期保留您的个人身份信息</li>
+            </ul>
+
+            <h3>4.2 数据安全</h3>
+            <p>我们采取合理的技术和组织措施来保护您的个人信息，防止意外丢失、未经授权的访问、使用、更改或披露。</p>
+
+            <h2>5. 您的权利</h2>
+            <p>您有权：</p>
+            <ul>
+                <li>访问我们持有的关于您的个人信息</li>
+                <li>要求更正不准确的个人信息</li>
+                <li>要求删除您的个人信息</li>
+                <li>限制或反对我们处理您的个人信息</li>
+                <li>数据可移植性</li>
+                <li>撤回同意</li>
+            </ul>
+
+            <h2>6. 儿童隐私</h2>
+            <p>我们的服务不面向13岁以下的儿童。我们不会故意收集13岁以下儿童的个人信息。如果我们发现收集了13岁以下儿童的个人信息，我们会尽快删除这些信息。</p>
+
+            <h2>7. 隐私政策变更</h2>
+            <p>我们可能会不时更新本隐私政策。任何更改都会在此页面上发布新版本，并更新"最后更新"日期。我们建议您定期查看本政策以了解任何变更。</p>
+
+            <h2>8. 联系我们</h2>
+            <p>如果您对本隐私政策或您的个人信息有任何疑问、意见或建议，请通过以下方式与我们联系：</p>
+            <div class="contact-info">
+                <p><strong>开发者名称：</strong>你的小可禾</p>
+                <p><strong>电子邮箱：</strong><a href="mailto:your-email@example.com?subject=隐私政策咨询&body=尊敬的小可禾团队，您好！" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <!-- 英文隐私政策 -->
+        <div id="policy-en" class="policy-content">
+            <div class="last-updated">Last Updated: <strong>December 1, 2024</strong></div>
+
+            <h2>1. Introduction</h2>
+            <p>Welcome to "<strong>Video Parser Tool</strong>" (hereinafter referred to as "this App"). We highly value your privacy protection and are committed to transparently explaining how we collect, use, and protect your information.</p>
+            <p>This Privacy Policy explains how we handle your personal information when you use our application.</p>
+
+            <h2>2. Information Collection and Use</h2>
+            <h3>2.1 Information We Collect</h3>
+            <p>To provide better services, we may collect the following information:</p>
+            <ul>
+                <li><strong>Device Information</strong>: Device model, operating system version, unique device identifier</li>
+                <li><strong>Usage Data</strong>: App usage frequency, feature usage, crash reports</li>
+                <li><strong>Network Information</strong>: IP address, network type (WiFi/Mobile data)</li>
+                <li><strong>Parse Records</strong>: Video links you parse and results (stored locally on device only)</li>
+            </ul>
+
+            <h3>2.2 Purpose of Information Use</h3>
+            <ul>
+                <li>Provide core video parsing functionality</li>
+                <li>Improve app performance and user experience</li>
+                <li>Analyze and fix app crash issues</li>
+                <li>Personalized content recommendations</li>
+                <li>Display relevant advertisements</li>
+            </ul>
+
+            <h2>3. Third-Party Services</h2>
+            <p>We have integrated the following third-party services:</p>
+            <ul>
+                <li><strong>Google AdMob</strong>: For displaying advertisements. AdMob may collect device information for personalized advertising.</li>
+                <li><strong>Google Analytics</strong>: For analyzing app usage to help us improve our services.</li>
+            </ul>
+            <p>We recommend you review the privacy policies of these third parties to understand how they handle your data.</p>
+
+            <h2>4. Data Storage and Protection</h2>
+            <h3>4.1 Data Storage</h3>
+            <ul>
+                <li>Your parsing records and history data are stored locally on the device only</li>
+                <li>Analytics data and crash reports are encrypted and stored on secure servers</li>
+                <li>We do not retain your personally identifiable information for extended periods</li>
+            </ul>
+
+            <h3>4.2 Data Security</h3>
+            <p>We take reasonable technical and organizational measures to protect your personal information against accidental loss, unauthorized access, use, alteration, or disclosure.</p>
+
+            <h2>5. Your Rights</h2>
+            <p>You have the right to:</p>
+            <ul>
+                <li>Access personal information we hold about you</li>
+                <li>Request correction of inaccurate personal information</li>
+                <li>Request deletion of your personal information</li>
+                <li>Restrict or object to our processing of your personal information</li>
+                <li>Data portability</li>
+                <li>Withdraw consent</li>
+            </ul>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Our services are not directed to children under 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information as soon as possible.</p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated "Last Updated" date. We encourage you to review this policy periodically for any changes.</p>
+
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions, comments, or suggestions about this Privacy Policy or your personal information, please contact us at:</p>
+            <div class="contact-info">
+                <p><strong>Developer Name:</strong> Your Xiao Ke He</p>
+                <p><strong>Email:</strong><a href="mailto:your-email@example.com?subject=Privacy Policy Inquiry&body=Dear Xiao Ke He Team, Hello!" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <!-- 繁体中文隐私政策 -->
+        <div id="policy-zh-TW" class="policy-content">
+            <div class="last-updated">最後更新日期：<strong>2024年12月1日</strong></div>
+            
+            <h2>1. 簡介</h2>
+            <p>歡迎使用"<strong>視頻解析工具</strong>"（以下簡稱"本應用"）。我們高度重視您的隱私保護，並致力於透明地說明我們如何收集、使用和保護您的信息。</p>
+            <p>本隱私政策解釋了當您使用我們的應用時，我們如何處理您的個人信息。</p>
+
+            <h2>2. 信息收集與使用</h2>
+            <h3>2.1 我們收集的信息</h3>
+            <p>為了提供更好的服務，我們可能會收集以下信息：</p>
+            <ul>
+                <li><strong>設備信息</strong>：設備型號、操作系統版本、唯一設備標識符</li>
+                <li><strong>使用數據</strong>：應用使用頻率、功能使用情況、崩潰報告</li>
+                <li><strong>網絡信息</strong>：IP地址、網絡類型（WiFi/移動數據）</li>
+                <li><strong>解析記錄</strong>：您解析的視頻鏈接和結果（僅存儲在本地設備）</li>
+            </ul>
+
+            <h3>2.2 信息使用目的</h3>
+            <ul>
+                <li>提供視頻解析核心功能</li>
+                <li>改進應用性能和用戶體驗</li>
+                <li>分析和修復應用崩潰問題</li>
+                <li>個性化內容推薦</li>
+                <li>顯示相關廣告</li>
+            </ul>
+
+            <h2>3. 第三方服務</h2>
+            <p>我們集成了以下第三方服務：</p>
+            <ul>
+                <li><strong>Google AdMob</strong>：用於展示廣告。AdMob可能會收集設備信息用於個性化廣告推薦。</li>
+                <li><strong>Google Analytics</strong>：用於分析應用使用情況，幫助我們改進服務。</li>
+            </ul>
+            <p>我們建議您查看這些第三方的隱私政策，了解他們如何處理您的數據。</p>
+
+            <h2>4. 數據存儲與保護</h2>
+            <h3>4.1 數據存儲</h3>
+            <ul>
+                <li>您的解析記錄和歷史數據僅存儲在設備本地</li>
+                <li>分析數據和崩潰報告會加密後存儲在安全的服務器上</li>
+                <li>我們不會長期保留您的個人身份信息</li>
+            </ul>
+
+            <h3>4.2 數據安全</h3>
+            <p>我們採取合理的技術和組織措施來保護您的個人信息，防止意外丟失、未經授權的訪問、使用、更改或披露。</p>
+
+            <h2>5. 您的權利</h2>
+            <p>您有權：</p>
+            <ul>
+                <li>訪問我們持有的關於您的個人信息</li>
+                <li>要求更正不準確的個人信息</li>
+                <li>要求刪除您的個人信息</li>
+                <li>限制或反對我們處理您的個人信息</li>
+                <li>數據可移植性</li>
+                <li>撤回同意</li>
+            </ul>
+
+            <h2>6. 兒童隱私</h2>
+            <p>我們的服務不面向13歲以下的兒童。我們不會故意收集13歲以下兒童的個人信息。如果我們發現收集了13歲以下兒童的個人信息，我們會盡快刪除這些信息。</p>
+
+            <h2>7. 隱私政策變更</h2>
+            <p>我們可能會不時更新本隱私政策。任何更改都會在此頁面上發布新版本，並更新"最後更新"日期。我們建議您定期查看本政策以了解任何變更。</p>
+
+            <h2>8. 聯繫我們</h2>
+            <p>如果您對本隱私政策或您的個人信息有任何疑問、意見或建議，請通過以下方式與我們聯繫：</p>
+            <div class="contact-info">
+                <p><strong>開發者名稱：</strong>你的小可禾</p>
+                <p><strong>電子郵箱：</strong><a href="mailto:your-email@example.com?subject=隱私政策咨詢&body=尊敬的小可禾團隊，您好！" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <!-- 日语隐私政策 -->
+        <div id="policy-ja" class="policy-content">
+            <div class="last-updated">最終更新日：<strong>2024年12月1日</strong></div>
+            
+            <h2>1. はじめに</h2>
+            <p>"<strong>ビデオ解析ツール</strong>"（以下「本アプリ」といいます）をご利用いただき、ありがとうございます。私たちはお客様のプライバシー保護を非常に重視しており、情報の収集、使用、保護方法について透明性を持って説明することに努めています。</p>
+            <p>本プライバシーポリシーは、当社のアプリケーションをご利用いただく際に、個人情報をどのように取り扱うかを説明します。</p>
+
+            <h2>2. 情報の収集と使用</h2>
+            <h3>2.1 収集する情報</h3>
+            <p>より良いサービスを提供するために、以下の情報を収集する場合があります：</p>
+            <ul>
+                <li><strong>デバイス情報</strong>：デバイスモデル、OSバージョン、固有デバイス識別子</li>
+                <li><strong>使用データ</strong>：アプリ使用頻度、機能使用状況、クラッシュレポート</li>
+                <li><strong>ネットワーク情報</strong>：IPアドレス、ネットワークタイプ（WiFi/モバイルデータ）</li>
+                <li><strong>解析記録</strong>：解析した動画リンクと結果（デバイス内のみに保存）</li>
+            </ul>
+
+            <h3>2.2 情報の使用目的</h3>
+            <ul>
+                <li>ビデオ解析のコア機能の提供</li>
+                <li>アプリのパフォーマンスとユーザー体験の向上</li>
+                <li>アプリのクラッシュ問題の分析と修正</li>
+                <li>パーソナライズされたコンテンツの推薦</li>
+                <li>関連広告の表示</li>
+            </ul>
+
+            <h2>3. 第三者サービス</h2>
+            <p>以下の第三者サービスを統合しています：</p>
+            <ul>
+                <li><strong>Google AdMob</strong>：広告表示のために使用します。AdMobはパーソナライズ広告のためにデバイス情報を収集する場合があります。</li>
+                <li><strong>Google Analytics</strong>：アプリの使用状況を分析し、サービスの改善に役立てます。</li>
+            </ul>
+            <p>これらの第三者がデータをどのように取り扱うかについては、各社のプライバシーポリシーを確認することをお勧めします。</p>
+
+            <h2>4. データの保存と保護</h2>
+            <h3>4.1 データの保存</h3>
+            <ul>
+                <li>解析記録と履歴データはデバイス内にのみ保存されます</li>
+                <li>分析データとクラッシュレポートは暗号化され、安全なサーバーに保存されます</li>
+                <li>個人を特定できる情報は長期間保持しません</li>
+            </ul>
+
+            <h3>4.2 データのセキュリティ</h3>
+            <p>私たちは、偶発的な紛失、不正アクセス、使用、変更、開示から個人情報を保護するために、合理的な技術的および組織的措置を講じています。</p>
+
+            <h2>5. お客様の権利</h2>
+            <p>お客様には以下の権利があります：</p>
+            <ul>
+                <li>当社が保有する個人情報へのアクセス</li>
+                <li>不正確な個人情報の訂正要求</li>
+                <li>個人情報の削除要求</li>
+                <li>個人情報の処理の制限または異議申し立て</li>
+                <li>データの移植性</li>
+                <li>同意の撤回</li>
+            </ul>
+
+            <h2>6. 子供のプライバシー</h2>
+            <p>私たちのサービスは13歳未満の子供を対象としていません。13歳未満の子供から故意に個人情報を収集することはありません。13歳未満の子供から個人情報を収集したことに気付いた場合は、速やかにその情報を削除するための措置を講じます。</p>
+
+            <h2>7. プライバシーポリシーの変更</h2>
+            <p>本プライバシーポリシーは随時更新される場合があります。変更がある場合は、このページに新しいバージョンを掲載し、「最終更新日」を更新します。変更内容を確認するために、定期的に本ポリシーを確認することをお勧めします。</p>
+
+            <h2>8. お問い合わせ</h2>
+            <p>本プライバシーポリシーまたはお客様の個人情報についてご質問、ご意見、ご提案がございましたら、以下の方法で当社までご連絡ください：</p>
+            <div class="contact-info">
+                <p><strong>開発者名：</strong>あなたの小可禾</p>
+                <p><strong>メール：</strong><a href="mailto:your-email@example.com?subject=プライバシーポリシーに関するお問い合わせ&body=小可禾チームの皆様、こんにちは！" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <!-- 韩语隐私政策 -->
+        <div id="policy-ko" class="policy-content">
+            <div class="last-updated">마지막 업데이트: <strong>2024년 12월 1일</strong></div>
+            
+            <h2>1. 소개</h2>
+            <p>"<strong>비디오 파서 도구</strong>"(이하 "이 앱")를 사용해 주셔서 감사합니다. 우리는 귀하의 개인정보 보호를 매우 중요하게 여기며, 정보 수집, 사용 및 보호 방법을 투명하게 설명하기 위해 최선을 다하고 있습니다.</p>
+            <p>이 개인정보 처리방침은 귀하가 우리 애플리케이션을 사용할 때 개인정보를 어떻게 처리하는지 설명합니다.</p>
+
+            <h2>2. 정보 수집 및 사용</h2>
+            <h3>2.1 수집하는 정보</h3>
+            <p>더 나은 서비스를 제공하기 위해 다음과 같은 정보를 수집할 수 있습니다:</p>
+            <ul>
+                <li><strong>기기 정보</strong>: 기기 모델, 운영 체제 버전, 고유 기기 식별자</li>
+                <li><strong>사용 데이터</strong>: 앱 사용 빈도, 기능 사용 현황, 충돌 보고서</li>
+                <li><strong>네트워크 정보</strong>: IP 주소, 네트워크 유형(WiFi/모바일 데이터)</li>
+                <li><strong>파싱 기록</strong>: 파싱한 비디오 링크 및 결과(기기 내에만 저장)</li>
+            </ul>
+
+            <h3>2.2 정보 사용 목적</h3>
+            <ul>
+                <li>비디오 파싱 핵심 기능 제공</li>
+                <li>앱 성능 및 사용자 경험 개선</li>
+                <li>앱 충돌 문제 분석 및 수정</li>
+                <li>맞춤형 콘텐츠 추천</li>
+                <li>관련 광고 표시</li>
+            </ul>
+
+            <h2>3. 제3자 서비스</h2>
+            <p>다음과 같은 제3자 서비스를 통합했습니다:</p>
+            <ul>
+                <li><strong>Google AdMob</strong>: 광고 표시를 위해 사용됩니다. AdMob은 맞춤형 광고를 위해 기기 정보를 수집할 수 있습니다.</li>
+                <li><strong>Google Analytics</strong>: 앱 사용 현황을 분석하여 서비스 개선에 도움을 줍니다.</li>
+            </ul>
+            <p>이러한 제3자들이 데이터를 어떻게 처리하는지 이해하기 위해 해당 업체의 개인정보 처리방침을 검토하는 것을 권장합니다.</p>
+
+            <h2>4. 데이터 저장 및 보호</h2>
+            <h3>4.1 데이터 저장</h3>
+            <ul>
+                <li>파싱 기록 및 이력 데이터는 기기 내에만 저장됩니다</li>
+                <li>분석 데이터 및 충돌 보고서는 암호화되어 안전한 서버에 저장됩니다</li>
+                <li>개인 식별 정보는 장기간 보관하지 않습니다</li>
+            </ul>
+
+            <h3>4.2 데이터 보안</h3>
+            <p>우리는 우발적인 손실, 무단 액세스, 사용, 변경 또는 공개로부터 귀하의 개인정보를 보호하기 위해 합리적인 기술적 및 조직적 조치를 취합니다.</p>
+
+            <h2>5. 귀하의 권리</h2>
+            <p>귀하는 다음과 같은 권리가 있습니다:</p>
+            <ul>
+                <li>당사가 보유한 귀하의 개인정보에 대한 액세스</li>
+                <li>부정확한 개인정보의 정정 요청</li>
+                <li>귀하의 개인정보 삭제 요청</li>
+                <li>귀하의 개인정보 처리 제한 또는 이의 제기</li>
+                <li>데이터 이식성</li>
+                <li>동의 철회</li>
+            </ul>
+
+            <h2>6. 어린이 개인정보 보호</h2>
+            <p>당사의 서비스는 13세 미만 어린이를 대상으로 하지 않습니다. 당사는 13세 미만 어린이로부터 고의로 개인정보를 수집하지 않습니다. 13세 미만 어린이로부터 개인정보를 수집한 사실을 알게 된 경우, 가능한 한 빨리 해당 정보를 삭제하기 위한 조치를 취할 것입니다.</p>
+
+            <h2>7. 개인정보 처리방침 변경</h2>
+            <p>당사는 이 개인정보 처리방침을 때때로 업데이트할 수 있습니다. 모든 변경 사항은 이 페이지에 새 버전으로 게시되며 "마지막 업데이트" 날짜가 업데이트됩니다. 변경 사항을 확인하기 위해 정기적으로 이 정책을 검토하는 것을 권장합니다.</p>
+
+            <h2>8. 문의하기</h2>
+            <p>이 개인정보 처리방침 또는 귀하의 개인정보에 대한 질문, 의견 또는 제안 사항이 있으시면 다음 방법으로 문의해 주세요:</p>
+            <div class="contact-info">
+                <p><strong>개발자 이름:</strong> 당신의 샤오커허</p>
+                <p><strong>이메일:</strong><a href="mailto:your-email@example.com?subject=개인정보 처리방침 문의&body=샤오커허 팀 여러분, 안녕하세요!" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <!-- 俄语隐私政策 -->
+        <div id="policy-ru" class="policy-content">
+            <div class="last-updated">Последнее обновление: <strong>1 декабря 2024 г.</strong></div>
+            
+            <h2>1. Введение</h2>
+            <p>Добро пожаловать в "<strong>Инструмент анализа видео</strong>" (далее именуемый "это приложение"). Мы высоко ценим вашу конфиденциальность и стремимся прозрачно объяснять, как мы собираем, используем и защищаем вашу информацию.</p>
+            <p>Настоящая Политика конфиденциальности объясняет, как мы обрабатываем вашу личную информацию при использовании нашего приложения.</p>
+
+            <h2>2. Сбор и использование информации</h2>
+            <h3>2.1 Информация, которую мы собираем</h3>
+            <p>Для предоставления лучших услуг мы можем собирать следующую информацию:</p>
+            <ul>
+                <li><strong>Информация об устройстве</strong>: Модель устройства, версия операционной системы, уникальный идентификатор устройства</li>
+                <li><strong>Данные об использовании</strong>: Частота использования приложения, использование функций, отчеты о сбоях</li>
+                <li><strong>Сетевая информация</strong>: IP-адрес, тип сети (WiFi/мобильные данные)</li>
+                <li><strong>Записи анализа</strong>: Ссылки на видео, которые вы анализируете, и результаты (хранятся только локально на устройстве)</li>
+            </ul>
+
+            <h3>2.2 Цель использования информации</h3>
+            <ul>
+                <li>Предоставление основной функциональности анализа видео</li>
+                <li>Улучшение производительности приложения и пользовательского опыта</li>
+                <li>Анализ и устранение проблем сбоев приложения</li>
+                <li>Персонализированные рекомендации контента</li>
+                <li>Отображение релевантной рекламы</li>
+            </ul>
+
+            <h2>3. Сторонние службы</h2>
+            <p>Мы интегрировали следующие сторонние службы:</p>
+            <ul>
+                <li><strong>Google AdMob</strong>: Для показа рекламы. AdMob может собирать информацию об устройстве для персонализированной рекламы.</li>
+                <li><strong>Google Analytics</strong>: Для анализа использования приложения, чтобы помочь нам улучшить наши услуги.</li>
+            </ul>
+            <p>Мы рекомендуем вам ознакомиться с политиками конфиденциальности этих третьих сторон, чтобы понять, как они обрабатывают ваши данные.</p>
+
+            <h2>4. Хранение и защита данных</h2>
+            <h3>4.1 Хранение данных</h3>
+            <ul>
+                <li>Ваши записи анализа и исторические данные хранятся только локально на устройстве</li>
+                <li>Данные аналитики и отчеты о сбоях шифруются и хранятся на безопасных серверах</li>
+                <li>Мы не храним вашу личную идентифицирующую информацию в течение длительного времени</li>
+            </ul>
+
+            <h3>4.2 Безопасность данных</h3>
+            <p>Мы принимаем разумные технические и организационные меры для защиты вашей личной информации от случайной потери, несанкционированного доступа, использования, изменения или раскрытия.</p>
+
+            <h2>5. Ваши права</h2>
+            <p>Вы имеете право:</p>
+            <ul>
+                <li>Доступа к личной информации, которую мы храним о вас</li>
+                <li>Запросить исправление неточной личной информации</li>
+                <li>Запросить удаление вашей личной информации</li>
+                <li>Ограничить или возразить против обработки вашей личной информации</li>
+                <li>Переносимость данных</li>
+                <li>Отозвать согласие</li>
+            </ul>
+
+            <h2>6. Конфиденциальность детей</h2>
+            <p>Наши услуги не предназначены для детей младше 13 лет. Мы сознательно не собираем личную информацию от детей младше 13 лет. Если мы узнаем, что собрали личную информацию от ребенка младше 13 лет, мы примем меры для удаления такой информации как можно скорее.</p>
+
+            <h2>7. Изменения в настоящей Политике конфиденциальности</h2>
+            <p>Мы можем время от времени обновлять настоящую Политику конфиденциальности. Любые изменения будут размещены на этой странице с обновленной датой "Последнего обновления". Мы рекомендуем вам периодически просматривать эту политику для любых изменений.</p>
+
+            <h2>8. Свяжитесь с нами</h2>
+            <p>Если у вас есть какие-либо вопросы, комментарии или предложения относительно настоящей Политики конфиденциальности или вашей личной информации, пожалуйста, свяжитесь с нами по адресу:</p>
+            <div class="contact-info">
+                <p><strong>Имя разработчика:</strong> Ваш Сяо Кэ Хэ</p>
+                <p><strong>Email:</strong><a href="mailto:your-email@example.com?subject=Вопрос о политике конфиденциальности&body=Уважаемая команда Сяо Кэ Хэ, здравствуйте!" class="email-link">your-email@example.com</a></p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2024 视频解析工具. 保留所有权利. ❤ 用心保护您的隐私</p>
+        </div>
+    </div>
+
+    <div class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const langButtons = document.querySelectorAll('.lang-btn');
+            const policyContents = document.querySelectorAll('.policy-content');
+            const backToTopBtn = document.querySelector('.back-to-top');
+            
+            // 从localStorage获取保存的语言偏好，如果没有则使用浏览器语言
+            const savedLang = localStorage.getItem('preferredLanguage') || 
+                             (navigator.language.startsWith('zh') ? 'zh' : 'en');
+            
+            // 初始化语言
+            switchLanguage(savedLang);
+            
+            // 为所有语言按钮添加点击事件
+            langButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const lang = this.getAttribute('data-lang');
+                    switchLanguage(lang);
+                });
+            });
+            
+            // 返回顶部按钮功能
+            window.addEventListener('scroll', function() {
+                if (window.pageYOffset > 300) {
+                    backToTopBtn.classList.add('visible');
+                } else {
+                    backToTopBtn.classList.remove('visible');
+                }
+            });
+            
+            backToTopBtn.addEventListener('click', function() {
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+            
+            // 创建漂浮的心形
+            createFloatingHearts();
+            
+            function switchLanguage(lang) {
+                // 更新按钮状态
+                langButtons.forEach(btn => {
+                    btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+                });
+                
+                // 显示选中的语言内容
+                policyContents.forEach(content => {
+                    content.classList.toggle('active', content.id === `policy-${lang}`);
+                });
+                
+                // 保存语言偏好
+                localStorage.setItem('preferredLanguage', lang);
+                
+                // 更新页面标题
+                updatePageTitle(lang);
+            }
+            
+            function updatePageTitle(lang) {
+                const titles = {
+                    'zh': '隐私政策',
+                    'zh-TW': '隱私政策',
+                    'en': 'Privacy Policy',
+                    'ja': 'プライバシーポリシー',
+                    'ko': '개인정보 처리방침',
+                    'ru': 'Политика конфиденциальности'
+                };
+                
+                document.title = `${titles[lang]} | Video Parser Tool`;
+            }
+            
+            function createFloatingHearts() {
+                const container = document.querySelector('.container');
+                const heartCount = 15;
+                
+                for (let i = 0; i < heartCount; i++) {
+                    const heart = document.createElement('div');
+                    heart.className = 'heart-animation';
+                    heart.innerHTML = '❤';
+                    heart.style.left = `${Math.random() * 100}%`;
+                    heart.style.animationDelay = `${Math.random() * 5}s`;
+                    heart.style.fontSize = `${Math.random() * 10 + 10}px`;
+                    container.appendChild(heart);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
